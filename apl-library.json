@@ -1,20 +1,20 @@
 {
-  "name": "prices",
-  "package": "prices",
-  "version": "1.0.0",
-  "title": "مكتبة prices — مكتبة prices للغة APL للغة APL",
-  "description": "مكتبة prices للغة APL. كلمات عربية للغة APL تلف حزمة prices.",
-  "entry": "prices_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "prices"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "prices"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-prices"
+ "name": "prices",
+ "package": "prices",
+ "version": "1.0.0",
+ "title": "مكتبة prices للغة APL",
+ "description": "مكتبة prices للغة APL. كلمات عربية للغة APL تلف حزمة prices.",
+ "entry": "prices_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "prices"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "prices"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-prices"
 }
